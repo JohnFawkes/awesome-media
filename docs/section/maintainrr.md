@@ -1,6 +1,6 @@
 # MAINTAINERR
 
-[Maintainerr](https://github.com/jorenn92/Maintainerr) makes managing your media easy.
+[Maintainerr](https://github.com/Maintainerr/Maintainerr) makes managing your media easy.
 
 - Do you hate being the janitor of your server?
 - Do you have a lot of media that never gets watched?
